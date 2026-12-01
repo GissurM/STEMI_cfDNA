@@ -1,2 +1,3 @@
 # STEMI_cfDNA
-Record of scripts exclusive for the STEMI cfDNA study 
+Record of scripts used in the following study: Transient cell-free DNA subnucleosomal fragments during acute myocardial infarction.
+ 
